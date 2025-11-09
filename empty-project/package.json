@@ -1,0 +1,17 @@
+{
+  "name": "empty-project",
+  "version": "1.0.0",
+  "description": "A project template with an empty source directory.",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^4.0.0"
+  }
+}

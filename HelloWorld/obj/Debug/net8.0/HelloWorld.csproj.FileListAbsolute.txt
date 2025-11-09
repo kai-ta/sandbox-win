@@ -1,0 +1,14 @@
+C:\Users\kaita\MyApp\HelloWorld\bin\Debug\net8.0\HelloWorld.exe
+C:\Users\kaita\MyApp\HelloWorld\bin\Debug\net8.0\HelloWorld.deps.json
+C:\Users\kaita\MyApp\HelloWorld\bin\Debug\net8.0\HelloWorld.runtimeconfig.json
+C:\Users\kaita\MyApp\HelloWorld\bin\Debug\net8.0\HelloWorld.dll
+C:\Users\kaita\MyApp\HelloWorld\bin\Debug\net8.0\HelloWorld.pdb
+C:\Users\kaita\MyApp\HelloWorld\obj\Debug\net8.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kaita\MyApp\HelloWorld\obj\Debug\net8.0\HelloWorld.AssemblyInfoInputs.cache
+C:\Users\kaita\MyApp\HelloWorld\obj\Debug\net8.0\HelloWorld.AssemblyInfo.cs
+C:\Users\kaita\MyApp\HelloWorld\obj\Debug\net8.0\HelloWorld.csproj.CoreCompileInputs.cache
+C:\Users\kaita\MyApp\HelloWorld\obj\Debug\net8.0\HelloWorld.dll
+C:\Users\kaita\MyApp\HelloWorld\obj\Debug\net8.0\refint\HelloWorld.dll
+C:\Users\kaita\MyApp\HelloWorld\obj\Debug\net8.0\HelloWorld.pdb
+C:\Users\kaita\MyApp\HelloWorld\obj\Debug\net8.0\HelloWorld.genruntimeconfig.cache
+C:\Users\kaita\MyApp\HelloWorld\obj\Debug\net8.0\ref\HelloWorld.dll
